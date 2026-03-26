@@ -1,0 +1,157 @@
+<html>
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/aliasfin.m">aliasfin.m</a>
+</td>
+<td>
+Alias
+method example.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/condbern.m">condbern</a>
+</td>
+<td>
+Draws from a conditional Bernoulli distribution. Uses Rgens.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/copula.m">copula.m</a>
+</td>
+<td>
+Generates an iid sample from a two-dimensional Student's t copula.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/discinvtrans.m">discinvtrans.m</a>
+</td>
+<td>
+Faster discrete inverse-transform example
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/discIT.m">discIT.m</a>
+</td>
+<td>
+Discrete inverse-transform example
+</tr>
+
+
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/ellipsoid.m">ellipsoid.m</a>
+</td>
+<td>
+Calculates the surface density for an ellipsoid.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/ellipsoid_sample.m">ellipsoid_sample.m</a>
+</td>
+<td>
+Generates uniformly distributed points on the surface of an
+ellipsoid. Uses ellipsoid.m and rand_ellipsoid.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/mixturefin.m">mixturefin.m</a>
+</td>
+<td>
+Generates an iid sample from a mixture of normal distributions.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/normt.m">normt.m</a>
+</td>
+<td>
+Returns a single sample from a truncated normal distribution. Uses
+norminv.m (statistics toolbox).
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/rand_ellipsoid.m">rand_ellipsoid.m</a>
+</td>
+<td>
+Draw a uniform point on a ellipsoid, using acceptance-rejection. Uses
+ellipsoid.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/Rgens.m">Rgens.m</a>
+</td>
+<td>
+Calculated the normalization constant for the conditional Bernoulli distribution.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/tablook.m">tablook.m</a>
+</td>
+<td>
+Table lookup example.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/truncexp.m">truncexp.m</a>
+</td>
+<td>
+Generates an iid sample from a trunacted exponential distribution
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rvgen/unifperm.m">unifperm.m</a>
+</td>
+<td>
+Draws uniformly and without replacement k numbers out of n.
+</tr>
+
+</table>
+
+
+</br>
+<a href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook">back</a>
+</body>
+</html>

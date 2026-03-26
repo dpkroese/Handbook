@@ -1,0 +1,55 @@
+<html>
+
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/des/Inventory/">Inventory
+(folder)</a>
+</td>
+<td>
+(s,S) control policy example, using an event-oriented approach.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/des/MM1/">MM1
+(folder)</a>
+</td>
+<td>
+M/M/1 queueing system example, using an event-oriented approach.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/des/RepairMan/">RepairMan
+(folder)</a>
+</td>
+<td>
+Repairman system example, using an event-oriented approach.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/des/TandemQ/">TandemQ
+(folder)</a>
+</td>
+<td>
+Tandem queue system example, using an event-oriented approach.
+</tr>
+
+</table>
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+</html>

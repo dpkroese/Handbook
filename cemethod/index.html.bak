@@ -1,0 +1,80 @@
+<html>
+<body>
+
+<table border="1"  cellpadding="5">
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/cemethod/CEest.m">CEest.m</a>
+</td>
+<td>
+Estimates the probability that the minimum of independent beta random variables is greater 
+than a given threshold via CE.  Uses minbeta.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/cemethod/CESAT.m">CESAT.m</a>
+</td>
+<td>
+Solves a SAT problem via CE.  Uses sC.c (must be compiled first).  SATdata.mat contains the example used in the book.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/cemethod/minbeta.m">minbeta.m</a>
+</td>
+<td>
+Given a matrix, returns the smallest element in each row.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/cemethod/MLE/">MLE (folder)</a>
+</td>
+<td>
+Computes the MLE for Dirichlet data via the CE method.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/cemethod/peaks/">peaks (folder)</a>
+</td>
+<td>
+Contains examples of the CE method for optimization of the non-noisy and the noisy peaks function.
+</tr>
+
+
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/cemethod/SATdata.mat">SATdata.mat</a>
+</td>
+<td>
+Contains the SAT instance used in the book.  Load into the workspace via "load SATdata.mat".
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/cemethod/sC.c">sC.c</a>
+</td>
+<td>
+Evaluates the SAT score function efficiently, given a *sparse* matrix.  Must first be compiled within Matlab, using "mex sC.c".
+</tr>
+
+
+</table>
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+</html>

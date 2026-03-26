@@ -1,0 +1,63 @@
+%\usepackage{T1enc}
+
+%\usepackage{multicol}    % used for the two-column index
+%\usepackage{wrapfig}
+%\usepackage{upgreek}
+%\usepackage{algorithm}
+%\usepackage{stmaryrd} % nice brackets
+\usepackage{wrapfig}
+\usepackage{boxedminipage}
+\usepackage{boites} 
+\usepackage{pifont}
+\usepackage{tweaklist}
+\usepackage{algorithmicx}
+\usepackage{algpseudocode}
+\usepackage{algmatlab}
+\usepackage{euscript}
+\usepackage{boxedminipage}
+\usepackage{dcolumn}
+%\usepackage{fancyheadings}
+\usepackage{float}
+\usepackage{fancybox}
+\usepackage{rotating}
+\usepackage{multirow}
+\usepackage{latexsym}
+\usepackage{amssymb}
+\usepackage{amsmath}
+%\usepackage{amsthm}  % gives different style
+\usepackage{epsfig}
+\usepackage{color}
+\usepackage{verbatim}
+\usepackage{subfigure}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{lscape}
+\usepackage{psfrag}
+\usepackage{esvect}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Post Script Font File(s)
+
+% For TimesRoman Math (You must have MathTimes and MathTimes Plus 
+%                        font sets, order fonts from  www.yandy.com)
+% \usepackage[mtbold,noTS1]{m-times}
+
+% For PostScript text
+%\usepackage{w-bookps} %commented out for home
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% Graphicx.sty for Including PostScript .eps files
+
+%% If you don't have graphicx.sty available, unzip the graphics.zip
+%% file included in this package.
+
+% Choose one of these options, based on the system that you are using.
+% If none look like your system, use dvips
+% [dvips], [xdvi], [dvipdf], [dvipsone], [dviwindo], [emtex], [dviwin],
+% [pctexps],  [pctexwin],  [pctexhp],  [pctex32], [truetex], [tcidvi],
+% [oztex], [textures]
+
+\usepackage{graphicx}
+
+%\usepackage{hyperref} %Automatic hyperlinks in pdf.
+
+\usepackage{mparhack} % Fix \margref

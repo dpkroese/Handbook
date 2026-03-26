@@ -1,0 +1,85 @@
+<html>
+
+<body>
+
+<table border="1" cellpadding="5">
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/Inventory/demand.m">demand.m</a>
+</td>
+
+<td>
+Demand subroutine. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/Inventory/demandsize.m">demandsize.m</a>
+</td>
+<td>
+Generates the size of the demand.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/Inventory/interarrival.m">interarrival.m</a>
+</td>
+<td>
+Generates a demand interarrival time.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/Inventory/main.m">main.m</a>
+</td>
+<td>
+Main simulation script.  Uses demand.m, demandsize.m, interarrival.m, leadtime.m, order.m, and plottrace.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/Inventory/leadtime.m">leadtime.m</a>
+</td>
+<td>
+Generates a lead time for the order.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/Inventory/order.m">order.m</a>
+</td>
+<td>
+Order subroutine. 
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/Inventory/plottrace.m">plottrace.m</a>
+</td>
+<td>
+Plots the realization.
+</tr>
+
+
+</table>
+
+</br>
+<a href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/">back</a>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<html>
+
+
+<table  border=1 cellpadding="5">
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/cbe.m">cbe.m</a>
+</td>
+<td>
+Returns the b-ary representation of a number.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/extkorobov.m">extkorobov.m</a>
+</td>
+<td>
+Produces an extensible Korobov point set. Uses vdc.m. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/faure.m">faure.m</a>
+</td>
+<td>
+Produces a Faure point set. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/halton.m">halton.m</a>
+</td>
+<td>
+Produces a Halton point set. Uses vdc.m. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/hammersley.m">hammersley.m</a>
+</td>
+<td>
+Produces a Hammersley point set. Uses halton.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/korobov.m">korobov.m</a>
+</td>
+<td>
+Produces a Korobov point set.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/nbe.m">nbe.m</a>
+</td>
+<td>
+Produces the next b-ary number.
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/sobmat.m">sobmat.m</a>
+</td>
+<td>
+Returns the generator matrices for the Sobol' point set. Uses cbe.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/sobol.m">sobol.m</a>
+</td>
+<td>
+Produces a Sobol' point set. Uses sobmat.m. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/quasimc/vdc.m">vdc.m</a>
+</td>
+<td>
+Produces a van der Corput sequence. Uses nbe.m.
+</tr>
+
+
+
+</table>
+
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+</html>

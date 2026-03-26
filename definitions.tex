@@ -1,0 +1,547 @@
+%Definitions and Redefinitions
+
+
+
+\def\bfseries{\fontseries \bfdefault \selectfont \boldmath} %to get
+															%boldface
+															% in titles
+
+% for making verbatim code boxes
+\newenvironment{codebox}{ \small \bigskip \breakbox
+\verbatim \leftskip=8pt \vskip-10pt
+}{ \endverbatim \vskip-8pt \endbreakbox \bigskip}
+
+\newcommand{\term}[2]{\vskip2pt{\bf #1}\hskip1em #2}
+\def\qed{\halmos}
+ 
+%\let\example\relax %(since it is defined in w-book.cls, this undefines it)
+%\newtheorem{example}{Example}[chapter]
+
+\newtheorem{alg}{Algorithm}[chapter]
+%\newtheorem*{alg*}{Algorithm}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{remark}{Remark}[section]
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{procedure}{Procedure}
+
+\newtheorem{assumptions}{Assumptions}[section]
+
+\newcommand{\sgn}{\mathrm{sgn}}
+
+\newcommand{\ealg}{\end{alg}}
+\newcommand{\balg}{\begin{alg}}
+
+\newcommand{\st}{\: : \:} % such that
+
+\newcommand{\ceil}[1]{\left\lceil #1 \right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1 \right\rfloor}
+
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\Shan}{{\EuScript{H}}}
+\newcommand{\KL}{{\EuScript{D}}}
+\newcommand{\El}{{\EuScript{E}}}
+\newcommand{\MI}{\EuScript{M}} % mutual information
+\newcommand{\Lh}{\EuScript{L}} % likelihood
+\newcommand{\Fish}{\EuScript{I}}
+\newcommand{\Sc}{\EuScript{S}} % score function
+\newcommand{\bigO}{\EuScript{O}}
+
+\newcommand{\bvo}{\mbox{$\bv_{0}$}}
+
+\newcommand{\bmu}{\vect{\mu}}
+\newcommand{\bsig}{\vect{\sigma}}
+
+\newcommand{\lito}{$o$}
+
+\newcommand{\bS}{\mathbf{S}}
+\newcommand{\bL}{\mathbf{L}}
+\newcommand{\bl}{\mbox{\boldmath $\ell$}}
+\newcommand{\bs}{\mathbf{s}}
+\newcommand{\bQ}{\mathbf{Q}}
+\newcommand{\bG}{\mathbf{G}}
+\newcommand{\bg}{\mathbf{g}}
+\newcommand{\bSigma}{\mbox{\boldmath $\Sigma$}}
+\newcommand{\bB}{\mathbf{B}}
+\newcommand{\bz}{\mathbf{z}}
+
+\newcommand{\bincof}[2]{{{#1} \choose {#2}}}
+
+%\newcommand{\T}{\intercal}
+\newcommand{\T}{{\top}}
+\newcommand{\gr}{\mbox{$\nabla$}}
+
+\newcommand{\bK}{\mathbf{K}}
+\newcommand{\bX}{\mathbf{X}}
+\newcommand{\bx}{\mathbf{x}}
+\newcommand{\bk}{\mathbf{k}}
+\newcommand{\bq}{\mathbf{q}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bF}{\mathbf{F}}
+\newcommand{\br}{\mathbf{r}}
+\newcommand{\by}{\mathbf{y}}
+\newcommand{\bZ}{\mathbf{Z}}
+\newcommand{\bu}{\mathbf{u}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bY}{\mathbf{Y}}
+\newcommand{\bP}{\mathbf{P}}
+\newcommand{\bR}{\mathbf{R}}
+\newcommand{\bV}{\mathbf{V}}
+\newcommand{\bW}{\mathbf{W}}
+\newcommand{\bT}{\mathbf{T}}
+\newcommand{\bt}{\mathbf{t}}
+
+\newcommand{\dotsim}{\stackrel{\centerdot}{\sim}}
+\renewcommand{\le}{\leq}
+\renewcommand{\ge}{\geq}
+\renewcommand{\tilde}{\widetilde}
+\newcommand{\bnu}{\vect{\nu}}
+\newcommand{\btheta}{\vect{\theta}}
+\newcommand{\blambda}{\vect{\lambda}}
+\newcommand{\balpha}{\vect{\alpha}}
+\newcommand{\halmos}{\vspace{3mm} \hfill \mbox{$\Box$}}
+
+\newcommand{\ben}{\begin{enumerate}}
+\newcommand{\een}{\end{enumerate}}
+\newcommand{\beq}{\begin{equation}}
+\newcommand{\eeq}{\end{equation}}
+\newcommand{\ei}{\end{itemize}}
+\newcommand{\bi}{\begin{itemize}}
+\newcommand{\bex}{\begin{example}}
+\newcommand{\eex}{\end{example}}
+\newcommand{\berem}{\begin{remark}}
+\newcommand{\erem}{\end{remark}}
+\newcommand{\beprop}{\begin{proposition}}
+\newcommand{\eprop}{\end{proposition}}
+
+\newcommand{\bE}{\mathbf{E}}
+%\newcommand{\bJ}{\mbox{\boldmath $J$}}
+\newcommand{\ba}{\mathbf{a}}
+\newcommand{\bh}{\mathbf{h}}
+\newcommand{\bfb}{\mathbf{b}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bM}{\mathbf{M}}
+\newcommand{\bN}{\mathbf{N}}
+\newcommand{\bc}{\mathbf{c}}
+%\newcommand{\bc}{\begin{center}}
+\newcommand{\bbf}{\mathbf{f}}
+\newcommand{\bd}{\mathbf{d}}
+\newcommand{\bD}{\mathbf{D}}
+\newcommand{\bw}{\mathbf{w}}
+
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\var}{\Var}
+
+\newcommand{\SCV}{\mathrm{SCV}}
+
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\cov}{\Cov}
+
+\newcommand{\Supp}{\mathrm{Supp}}
+\newcommand{\matlab}{\mathrm{M}\mathrm{{\scriptstyle ATLAB}}}
+
+
+\newcommand{\bp}{\mathbf{p}}
+\newcommand{\bC}{\mathbf{C}}
+\newcommand{\bii}{\mathbf{i}}
+\newcommand{\bjj}{\mathbf{j}}
+\newcommand{\bII}{\mathbf{I}}
+\newcommand{\bv}{\mathbf{v}}
+
+\renewcommand{\epsilon}{\varepsilon}
+\renewcommand{\rho}{\varrho}
+\renewcommand{\log}{\ln}
+\renewcommand{\hat}{\widehat}
+\renewcommand{\leq}{\leqslant}
+\renewcommand{\geq}{\geqslant}
+
+\newcommand{\argmax}{\mathop{\rm argmax}}
+\newcommand{\argmin}{\mathop{\rm argmin}}
+
+\newcommand{\iid}{\text{iid }}
+
+\newcommand{\elite}{\mathop{\rm e}}
+\newcommand{\euler}{\mathop{\rm Euler}}
+\newcommand{\milstein}{\mathop{\rm Milstein}}
+
+\newcommand{\obs}{\mathop{\rm obs}}
+\newcommand{\mis}{\mathop{\rm mis}}
+\newcommand{\fin}{\mathop{\rm fin}}
+\newcommand{\start}{\mathop{\rm start}}
+\newcommand{\tot}{\mathop{\rm tot}}
+\newcommand{\difr}{\mathop{\rm difr}}
+\newcommand{\Conv}{\mathop{\mathbf{Conv}}}
+
+% Bernoulli distribution
+\newcommand{\Ber}{{\sf Ber}}
+\newcommand{\ber}{\Ber}
+
+% Erlang distribution
+\newcommand{\Erl}{{\sf Erl}}
+\newcommand{\erl}{\Erl}
+
+% Binomial distribution
+\newcommand{\Bin}{{\sf Bin}}
+\newcommand{\bin}{\Bin}
+
+% Cauchy distribution
+\newcommand{\Cauchy}{{\sf Cauchy}}
+\newcommand{\cauchy}{\Cauchy}
+
+% Negative binomial distribution
+\newcommand{\NegBin}{{\sf NegBin}}
+\newcommand{\negbin}{\NegBin}
+\newcommand{\negBin}{\NegBin}
+\newcommand{\Negbin}{\NegBin}
+\newcommand{\nbin}{\NegBin}
+\newcommand{\Nbin}{\NegBin}
+\newcommand{\NBin}{\NegBin}
+
+% Multinomial distribution
+\newcommand{\Mnom}{{\sf Mnom}}
+\newcommand{\mnom}{\Mnom}
+
+% Geometric distribution
+\newcommand{\Geo}{{\sf Geom}}
+\newcommand{\geo}{\Geo}
+\newcommand{\Geom}{\Geo}
+\newcommand{\geom}{\Geo}
+
+\newcommand{\NE}{{\sf NE}}
+
+% Hypergeometric distribution
+\newcommand{\Hyp}{{\sf Hyp}}
+
+% Poisson distribution
+\newcommand{\Poi}{{\sf Poi}}
+\newcommand{\poi}{\Poi}
+\newcommand{\Po}{\Poi}
+\newcommand{\po}{\Poi}
+
+% Uniform distribution (continuous)
+\newcommand{\U}{{\sf U}}
+
+% Exponential distribution
+\newcommand{\Ex}{{\sf Exp}}
+\newcommand{\ex}{\Ex}
+
+% Normal / Gaussian distribution
+\newcommand{\Nor}{{\sf N}}
+\newcommand{\nor}{\Nor}
+
+% Pareto distribution
+\newcommand{\Pareto}{{\sf Pareto}}
+\newcommand{\pareto}{\Pareto}
+\newcommand{\ParetoI}{{\sf ParetoI}}
+
+% Negative hypergeometric distribution
+\newcommand{\NegHyp}{{\sf NegHyp}}
+
+% Phase-type distributions
+\newcommand{\DiscPhase}{{\sf DPH}}
+\newcommand{\ContPhase}{{\sf PH}}
+
+% F distribution
+\newcommand{\Fdist}{{\sf F}}
+
+% Extreme value distributions
+\newcommand{\EVI}{{\sf ExValueI}}
+\newcommand{\EVII}{{\sf ExValueII}}
+\newcommand{\EVIII}{{\sf ExValueIII}}
+\newcommand{\Gumbel}{{\sf Gumbel}}
+\newcommand{\Frechet}{\text{\sf Fr\'{e}chet}}
+\newcommand{\gumbel}{\Gumbel}
+\newcommand{\frechet}{\Frechet}
+
+% Inverse Gaussian distribution
+\newcommand{\IGauss}{{\Wald}}
+\newcommand{\InvGauss}{\Wald}
+\newcommand{\Wald}{{\sf Wald}}
+
+% Logistic distribution
+\newcommand{\Logistic}{{\sf Logistic}}
+\newcommand{\logistic}{\Logistic}
+
+% Lognormal distribution
+\newcommand{\LogN}{{\sf LogN}}
+
+% Rayleigh distribution
+\newcommand{\Ray}{{\sf Rayleigh}}
+
+% Levy \alpha stable distribution
+\newcommand{\Stable}{{\sf Stable}}
+
+% Student's t distribution
+\newcommand{\Student}{{\sf t}}
+\newcommand{\student}{\Student}
+
+% von Mises distribution
+\newcommand{\vonMises}{{\sf vonMises}}
+
+% Dirichlet distribution
+\newcommand{\Dirichlet}{{\sf Dirichlet}}
+\newcommand{\dirichlet}{\Dirichlet}
+\newcommand{\Dir}{\Dirichlet}
+\newcommand{\dir}{\Dirichlet}
+
+% Gamma distribution
+\newcommand{\Gam}{{\sf Gamma}}
+\newcommand{\gam}{\Gam}
+
+% Inverse Gamma
+\newcommand{\invgam}{{\sf InvGamma}}
+% Beta distribution
+\newcommand{\Bet}{{\sf Beta}}
+\newcommand{\bet}{\Bet}
+
+% Weibull distribution
+\newcommand{\Weib}{{\sf Weib}}
+\newcommand{\weib}{\Weib}
+
+% Discrete uniform distribution
+\newcommand{\DU}{{\sf DU}}
+
+% Shifted exponential distribution
+\newcommand{\SE}{{\sf SExp}} 
+
+% Double exponential distribution
+%\newcommand{\DE}{{\sf DExp}}
+\newcommand{\DE}{{\sf Laplace}}
+\newcommand{\DExp}{\DE}
+\newcommand{\Laplace}{\DE}
+\newcommand{\laplace}{\DE}
+
+% Arcsine distribution
+\newcommand{\Arcsine}{{\sf Arcsine}}
+
+% Levy distribution
+\newcommand{\Levy}{\text{\sf L\'{e}vy}}
+
+% Generic distribution
+\newcommand{\Dist}{{\sf Dist}}
+
+% Wishart distribution
+\newcommand{\Wishart}{{\sf Wishart}}
+
+
+
+\newcommand{\Em}{\mathbb E}
+\newcommand{\Pm}{\mathbb P}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Rbar}{\overline{\mathbb R}}
+
+\newcommand{\B}{{\cal B}}
+\newcommand{\cB}{{\cal B}}
+\newcommand{\cE}{{\cal E}}
+
+\newcommand{\F}{\mathbb F}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+
+\newcommand{\scA}{\mathscr{A}}
+\newcommand{\scB}{\mathscr{B}}
+\newcommand{\scC}{\mathscr{C}}
+\newcommand{\scD}{\mathscr{D}}
+\newcommand{\scF}{\mathscr{F}}
+\newcommand{\scG}{\mathscr{G}}
+\newcommand{\scH}{\mathscr{H}}
+\newcommand{\scI}{\mathscr{I}}
+\newcommand{\scJ}{\mathscr{J}}
+\newcommand{\scL}{\mathscr{L}}
+\newcommand{\scM}{\mathscr{M}}
+\newcommand{\scP}{\mathscr{P}}
+\newcommand{\scS}{\mathscr{S}}
+\newcommand{\scR}{\mathscr{R}}
+\newcommand{\scU}{\mathscr{U}}
+\newcommand{\scE}{\mathscr{E}}
+\newcommand{\scT}{\mathscr{T}}
+\newcommand{\scV}{\mathscr{V}}
+\newcommand{\scW}{\mathscr{W}}
+\newcommand{\scX}{\mathscr{X}}
+\newcommand{\scY}{\mathscr{Y}}
+\newcommand{\scZ}{\mathscr{Z}}
+
+\newcommand{\gvn}{\,|\,}
+
+\newcommand{\e}{\mathrm{e}}
+
+\newcommand{\ds}{\displaystyle}
+
+\newcommand{\vect}[1]{\boldsymbol #1}
+
+
+\newcommand{\intrusion}[1]{\begin{list}{}%
+{\leftmargin\parindent\rightmargin0pt\listparindent0pt\parsep1ex%
+\labelwidth0pt\labelsep0pt}\item[]%\small\sf$\spadesuit$~#1 
+\small\sf COMMENT:~#1
+\end{list}}
+
+\newcommand{\convdistr}{\stackrel{d}{\longrightarrow}}
+\newcommand{\distrconv}{\convdistr}
+\newcommand{\distreq}{\stackrel{d}{=}}
+\newcommand{\eqdistr}{\distreq}
+
+\newcommand{\di}{\mathrm{d}}
+\newcommand{\tr}{\mathrm{tr}}
+
+\newcommand{\utterance}[1]{\begin{list}{}%
+{\leftmargin\parindent\rightmargin0pt\listparindent0pt\parsep1ex%
+\labelwidth0pt\labelsep0pt}\item[]\small\sf$\maltese$~#1 \end{list}}
+
+\newcommand{\zdravko}[1]{\begin{list}{}%
+{\leftmargin\parindent\rightmargin0pt\listparindent0pt\parsep1ex%
+\labelwidth0pt\labelsep0pt}\item[]\small\sf$\bigstar$~#1 \end{list}}
+
+\newcommand{\cF}{{{\cal F}}}
+\newcommand{\cG}{{{\cal G}}}
+\newcommand{\cH}{{\cal H}}
+
+\newcommand{\Prob}{\Pm}
+
+\newcommand{\cas}{{\stackrel{\mathrm{a.s.}}{\longrightarrow}\: }}
+%\newcommand{\cas}{\rightarrow}}
+
+\newcommand{\ra}{\rightarrow}
+\newcommand{\lra}{\leftrightarrow}
+\newcommand{\rar}{\rightarrow}
+\newcommand{\Rar}{\Rightarrow}
+\newcommand{\dar}{\downarrow}
+
+\newcommand{\chg}{\marginpar{*}}
+
+\newcommand{\Ito}{It\^{o}}
+
+\def\eps{\varepsilon}
+
+\newcommand{\margref}[1]{\marginpar{{\quad {\large \ding{43}}
+\pageref{#1}}}}
+\newcommand{\margreftwo}[2]{\marginpar{{\quad {\large \ding{43}}
+\pageref{#1} \pageref{#2}}}}
+
+\newenvironment{proof}{ {\em \noindent Proof:} }{ }
+
+\def\acronyms{
+\chapter*{Acronyms and Abbreviations}
+\markboth{Acronyms and Abbreviations}{Acronyms and Abbreviations}
+\addcontentsline{toc}{chapter}{\protect\numberline{\ }Acronyms and Abbreviations}}
+
+\def\acro#1#2{\vskip4pt\hbox to\textwidth{\normalsize
+\hbox to5pc{#1\hfill}\vtop{\advance\hsize by
+-5pc\raggedright\noindent#2}}}
+
+\def\symbols{
+\chapter*{List of Symbols}
+\markboth{Symbols}{Symbols}
+\addcontentsline{toc}{chapter}{\protect\numberline{\ }List of Symbols}}
+
+\def\symbol#1#2{\vskip4pt\hbox to\textwidth{\normalsize
+\hbox to5pc{#1\hfill}\vtop{\advance\hsize by
+-5pc\raggedright\noindent#2}}}
+
+
+\def\distributions{
+\chapter*{List of Distributions}
+\markboth{Distributions}{Distributions}
+\addcontentsline{toc}{chapter}{\protect\numberline{\ }List of Distributions}}
+
+\def\distro#1#2{\vskip4pt\hbox to\textwidth{\normalsize
+\hbox to5pc{#1\hfill}\vtop{\advance\hsize by
+-5pc\raggedright\noindent#2}}}
+
+%%  \renewcommand{\itemhook}{
+%% \setlength{\leftmargin}{1.0em}}[1]
+%% % \setlength{\labelwidth}2pt}
+%%  \setlength{\labelsep}{5pt}
+%%  \setlength{\parsep}{6pt}
+%%  \setlength{\itemsep}{1pt}
+%%  \setlength{\listparindent}{\parindent}
+%%  }
+
+\newcommand{\I}{\mathrm{I}}
+\renewcommand{\i}{\mathrm{i}}
+\newcommand{\cdf}{cdf } 
+\newcommand{\pdf}{pdf }
+\newcommand{\pmf}{pdf }
+
+\newcommand{\Cdf}{Cdf }
+\newcommand{\Pdf}{Pdf }
+\newcommand{\Pmf}{Pdf }
+
+\newcommand{\cdfs}{cdfs }
+\newcommand{\pdfs}{pdfs }
+\newcommand{\pmfs}{pdfs }
+
+\newcommand{\Cdfs}{Cdfs }
+\newcommand{\Pdfs}{Pdfs }
+\newcommand{\Pmfs}{Pdfs }
+
+\newcommand{\Pgf}{Probability generating function }
+\newcommand{\pgf}{probability generating function }
+
+\newcommand{\Pgfs}{Probability generating functions }
+\newcommand{\pgfs}{probability generating functions }
+
+\newcommand{\Mgf}{Moment generating function }
+\newcommand{\mgf}{moment generating function }
+
+\newcommand{\Mgfs}{Moment generating functions }
+\newcommand{\mgfs}{moment generating functions }
+
+\newcommand{\Cgf}{Cumulant generating function }
+\newcommand{\cgf}{cumulant generating function }
+
+\newcommand{\Cgfs}{Cumulant generating functions }
+\newcommand{\cgfs}{cumulant generating functions }
+
+\newcommand{\Cf}{Characteristic function }
+\newcommand{\cf}{characteristic function }
+
+\newcommand{\Cfs}{Characteristic functions }
+\newcommand{\cfs}{characteristic functions }
+
+\newcommand{\approxsim}{\stackrel{\mathrm{approx.}}{\sim}}
+
+%\newcommand{\iidsim}{\stackrel{\sim_{\iid}}}
+\newcommand{\iidsim}{\stackrel{\mathrm{iid}}{\sim}}
+\newcommand{\simiid}{\iidsim}
+\newcommand{\simiidt}{{\:{\sim}_{\mathrm{iid}}\:}}
+\newcommand{\diag}{\mathrm{diag}}
+
+\newcommand{\sech}{\mathrm{sech}}
+
+%\newcommand{\chk}[1]{\marginpar{\quad {\large \ding{118}} {#1}}}
+%\newcommand{\ver}{\marginpar{\quad {\large \ding{51}} }}
+%\newcommand{\chk}[1]{\footnote{\quad {\large \ding{118}} {#1}}}
+%\newcommand{\chk}[1]{\quad {\large \ding{118}}}
+%\newcommand{\ver}{{\large \ding{51}}}
+
+\newcommand{\chk}[1]{}
+\newcommand{\ver}{}
+
+\newcommand{\idef}{\stackrel{\mathrm{def}}{=}}
+
+
+% Time Series models
+\newcommand{\AR}{{\sf AR}} 
+\newcommand{\MA}{{\sf MA}} 
+\newcommand{\CH}{{\sf CH}}
+\newcommand{\ARMA}{{\sf ARMA}} 
+\newcommand{\ARIMA}{{\sf ARIMA}} 
+\newcommand{\ARCH}{{\sf ARCH}} 
+\newcommand{\GARCH}{{\sf GARCH}} 
+
+% Correlation
+\newcommand{\Corr}{\mathrm{Corr}}
+\newcommand{\corr}{\Corr}
+
+\newcommand{\bm}{\mathbf{m}}
+
+% Rank
+\newcommand{\rank}{\mathrm{rank}}
+\newcommand{\Rank}{\rank}
+
+% Space C^k
+\newcommand{\eC}{{\EuScript{C}}}

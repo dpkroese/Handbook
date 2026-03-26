@@ -1,0 +1,34 @@
+<html>
+<body>
+<table border="1" cellpadding="5">
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/unifrng/MRG32k3a.m">MRG32k3a.m</a>
+</td>
+<td>
+Returns the first 100 random numbers from this combined
+multiple-recursive generator
+</td>
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/unifrng/KISS99.m">KISS99.m</a>
+</td>
+<td>
+Returns the first 100 random numbers from Marsaglia's 
+KISS99 random number generator
+</td>
+</tr>
+
+
+</table>
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+</html>
+

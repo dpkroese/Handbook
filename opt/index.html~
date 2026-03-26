@@ -1,0 +1,185 @@
+<html>
+
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/DE_ex.m">DE_ex.m
+</a>
+</td>
+<td>
+Optimization of the Rosenbrock function via differential evolution. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/demand.m">demand.m</a>
+</td>
+
+<td>
+Demand subroutine for the (s,S) inventory problem. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/demandsize.m">demandsize.m</a>
+</td>
+<td>
+Generates the size of the demand for the (s,S) inventory problem. 
+</tr>
+
+
+
+
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/f.m">f.m</a>
+</td>
+<td>
+Cost function for the inventory system. Uses demand.m, demandsize.m, interarrival.m, leadtime.m, and order.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/GA_ex_fig.m">GA_ex_fig.m</a>
+</td>
+<td>
+An application of a binary-encoded genetic algorithm to the
+satisfiability (SAT) problem.  Uses SATdata.mat and sC.c.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/interarrival.m">interarrival.m</a>
+</td>
+<td>
+Generates a demand interarrival time for the (s,S) inventory problem. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/leadtime.m">leadtime.m</a>
+</td>
+<td>
+Generates a lead time for the order in the (s,S) inventory problem. 
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/opt_policy.m">opt_policy.m</a>
+</td>
+<td>
+Noisy optimization for an (s,S) inventory problem, using cross-entropy.  Uses f.m.
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/order.m">order.m</a>
+</td>
+<td>
+Order subroutine for the (s,S) inventory problem. 
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/SA.m">SA.m</a>
+</td>
+<td>
+An example of continuous optimization using simulated annealing.
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/SAnnealing_Multi_SA.m">SAnnealing_Multi_SA.m</a>
+</td>
+<td>
+Comparison of exact and approximate sampling from the Boltzmann
+distribution in the simulated annealing example.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/SATdata.mat">SATdata.mat</a>
+</td>
+<td>
+Contains the SAT instance used in the book.  Load into the workspace via "load SATdata.mat".
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/sC.c">sC.c</a>
+</td>
+<td>
+Evaluates the SAT score function efficiently, given a *sparse* matrix.  Must first be compiled within Matlab, using "mex sC.c".
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/SCM.m">SCM.m
+</a>
+</td>
+<td>
+CE optimization via the stochastic counterpart method.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/SCMb.m">SCMb.m
+</a>
+</td>
+<td>
+Similar to SCM.m. Estimates for mu and sigma are plotted.
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/opt/StochApprox.m">StochApprox.m</a>
+</td>
+<td>
+Noisy optimization example using stochastic approximation.
+</tr>
+
+
+
+</table>
+</br>
+<a href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook">back</a>
+</body>
+
+</html>

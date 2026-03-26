@@ -1,0 +1,132 @@
+<html>
+<body>
+
+<table border="1"  cellpadding="5">
+
+
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/convolution.m">convolution.m</a>
+</td>
+<td>
+Computes (exactly) the probability that a sum of independent exponentially-distributed random variables, each with a distinct parameter, exceeds a given threshold.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/expt.m">expt.m</a>
+</td>
+<td>
+Returns samples from a truncated exponential distribution.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/f_bar.m">f_bar.m</a>
+</td>
+<td>
+Samples from the conditional density of repair times, given that at least one edge in every
+path in the path set is not operational at time 1.  Uses path_sampling.m.
+
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/hetero_PMC.m">hetero_PMC.m</a>
+</td>
+<td>
+Estimates the reliability of a certain network via permutation Monte Carlo.  Uses S.m and convolution.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/IS_bounds.m">IS_bounds.m</a>
+</td>
+<td>
+Estimates the reliability of a network using importance sampling with bounds.  Uses f_bar.m, path_sampling.m, and S.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/leap_evolve.m">leap_evolve.m</a>
+</td>
+<td>
+Estimates the reliability of a certain network via the leap-evolve algorithm.  Uses S.m and convolution.m
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/merge.m">merge.m</a>
+</td>
+<td>
+Applies the merge algorithm of Elperin et al. (1991). Is used in merge_process.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/merge_process.m">merge_process.m</a>
+</td>
+<td>
+Estimates the reliability of a certain network via the merge
+algorithm.  Uses merge.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/path_sampling.m">path_sampling.m</a>
+</td>
+<td>
+Samples repair times from a set of paths.  Uses expt.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/">relbty_marginals (folder)</a>
+</td>
+<td>
+Estimates the reliability of a network using Markov chain Monte Carlo and the splitting method.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/S.m">S.m</a>
+</td>
+<td>
+Computes the time at which a network becomes operational (first and last nodes connected) given the times of repair.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/using_Sx.m">using_Sx.m</a>
+</td>
+<td>
+Illustrates how to use S.m for a certain graph.  Uses S.m.
+</tr>
+
+</table>
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+</html>

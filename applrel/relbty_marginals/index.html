@@ -1,0 +1,124 @@
+<html>
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/adam.m">adam.m</a>
+</td>
+<td>
+Implements the ADAM algorithm for network reliability estimation.  Uses nominal_pdf.m, threshold.m, stratified_split.m, and mcmc.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/conditional_pdfs.m">conditional_pdfs.m</a>
+</td>
+<td>
+Determines the structure of the conditional pdfs for the network reliability problem. 
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/conditional_rnd.m">conditional_rnd.m</a>
+</td>
+<td>
+Implements sampling from the conditionals for the network reliability problem. 
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/data.m">data.m</a>
+</td>
+<td>
+Generates problem data for various network reliability estimation problems.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/elite.m">elite.m</a>
+</td>
+<td>
+Determines the elite samples for the graph.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/mcmc.m">mcmc.m</a>
+</td>
+<td>
+Implements sampling from the transition kernel for the network reliability problem.  Uses elite.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/nominal_pdf.m">nominal_pdf.m</a>
+</td>
+<td>
+Implements sampling from the nominal pdf.  
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/relbty_marginals.m">relbty_marginals.m</a>
+</td>
+<td>
+Estimates the reliability of a network using Markov chain Monte Carlo and the splitting method.  Uses data.m, adam.m, 
+conditional_pdfs.m, conditional_rnd.m, W.m, and S.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/S.m">S.m</a>
+</td>
+<td>
+Computes the time at which a network becomes operational given a set of repair times.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/stratified_split.m">stratified_split.m</a>
+</td>
+<td>
+Generates the splitting factors required in the ADAM algorithm via conditional Bernoulli random variables. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/threshold.m">threshold.m</a>
+</td>
+<td>
+Implements the computation of the levels in the ADAM algorithm.  
+</tr>
+
+
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/relbty_marginals/W.m">W.m</a>
+</td>
+<td>
+Computes the likelihood ratio for importance sampling using conditional densities.  
+</tr>
+
+</table>
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/applrel/">back</a>
+</body>
+</html>

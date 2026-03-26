@@ -1,0 +1,231 @@
+\documentclass[12pt]{article}
+\input{definitions}
+\input{packages}
+% \usepackage{graphicx}
+ \usepackage{a4wide}
+
+\begin{document}
+\begin{center}
+
+{\Large  Handbook of Monte Carlo Methods
+\medskip
+
+Errata (Last Update \today)
+}
+\end{center}
+%NOTE: COMMENTED ITEMS ARE IMPORTANT, BUT NOT FOR PUTTING ON THE WEB
+
+We thank Professors Masanori Fushimi and Hirotaka Sakasegawa for finding many of the errata below
+when writing the Japanese translation of the Handbook (published in
+2014). Also thanks to Celestin de Villa and Gennadiy Rishkin for 
+for spotting the latest errors
+on Pages 107 and 114.
+ 
+
+\begin{enumerate}
+
+\item Page 5, Line $-5$: $\sum_{i=1}^k\ldots$ 
+\item Page 6, final part of Section~1.2.3:
+  matrix multiple recursive generators
+\item Page 22, reference 22: Sparse
+\item Page 63, Line $-1$: $\leq \ln f(b)$ 
+
+\item Page 29, Algorithm 2.1, Step 3: replace $b$ with $b_k$.
+
+\item Page 29, Section 2.3, Line 5: $d$ prime numbers.
+
+\item Page 31, Caption of Figure 2.2: \ldots bases 167 and 173 with
+  \ldots 
+\item Page 52, Line 4: $Y$ is the remainder of $X$.
+
+\item Page 64, 3rd paragraph: collection of points $x_1 < \cdots <
+x_{n+1}$. 
+
+\item Page 65, Steps 4 and 5 in Algorithm 3.12:\\
+4. If $U>p(Y)/\bar p_n(Y)$,  construct $\mathcal{X}_{n+1}=\mathcal{X}_{n}\cup \{Y\}$ to be the point set 
+$\mathcal{X}_n$ with the addition of point $Y$ for a total of $n+2$ sorted
+points. Increment $n = n+1$ and go to Step~2. \\
+5. If $U < p(U)/\bar p_n(Y)$, output $X_t = Y$ as a random variable
+from $f$.
+
+
+
+\item Page 81, Line 6: $\{w_i, i \neq J_1\}$. 
+
+\item Page 82. see \url{http://luc.devroye.org/rnbookindex.html}.
+
+\item Page 88, Property~7: $Y_0,Y_1,\ldots \simiid \ex(1)$. 
+
+\item Page 89, in Algorithm~4.5 and the preceding line:
+ Algorithm~4.10 $\ra$ Algorithm~4.11
+
+\item Page 98, comment in $\matlab$ code:  {\tt NegBin(m,p)}
+
+\item Page 105, Algorithm 4.22, Step 1: $S = U^2 + V^2$.
+
+\item Page 107, Algorithm 4.27. Set $V = 2V - 1$ instead of $V = V -
+  1/2$. 
+\item Page 110, Table 4.12, Condition for variance: $n > 4$.
+\item Page 114, Algorithm 4.33, Point 3. It should be $\ln U >
+  \ldots$. The corresponding matlab code is correct.
+  
+\item Page 123, Point 6: 
+   $\Stable(2,\beta) \ra \Stable(2,0)$.
+
+\item Page 130, Line 2 under Figure 4.18: $\Stable(2,\beta)$ should be
+$\Stable(2,0)$. 
+
+\item Page 131, 1st line below Algorithm 4.56:  $\Stable(2,\beta)$ should be
+$\Stable(2,0)$. 
+
+
+\item Page 149, Bartlett decomposition: lower triangular matrix.
+
+\item  Page 150, Algorithm 4.72: 
+lower triangular matrix.
+
+\item Page 155, Line 3 and Algorithm~5.2: $\bY$ should be solved from $\bZ = D^\T
+\bY$, not from  $\bZ = D \bY$. Moreover, the proof on Line 5 should read:
+\[
+\Em \bY \bY^\T =  (D^{-1})^\T \Em \bZ \bZ^\T D^{-1}
+= (D D^\T)^{-1} = \Lambda^{-1} = \Sigma\;. 
+\]
+ 
+\item Page 161, Line 19: $N$ should be $n$.
+
+\item Page 163, Line 10: \ldots $X_{t+1}$ given
+  $X_t = i$ \ldots
+\item Page 165, Line 1: the set of vertices of the unit hypercube,
+  define
+
+\item Page 167: second line below Fig 5.8: $\mu_4 \ra \mu_2$.
+
+\item Page 175, second line (5.7): 
+$\exp\bigg(  t \int ( \e^{\i\, \bs^\T \by} - 1)\,  \nu(\di
+\by)\bigg)$. 
+
+\item Page 175, Line $-3$: $(\delta_1,\delta_2)$ should be
+  $(\delta,\epsilon)$. 
+\item Page 178, Line 6: $t_{t+1}$ should be $t_{i+1}$.
+\item Page 188, above Example 5.12: $Y_{k+1}$ now has to be solved \ldots 
+\item Page 190, last line of assumption 5.6.1: for all $u \in \R$.
+
+\item Page 192, Theorem 5.6.1: Weak Order $\ra$ Strong Order
+\item Page 200, Property 3:  $X_t = B_t - \inf_{s \leq t} B_s = \sup_{s \leq
+t}(B_t - B_s)$.
+\item Page 201, first Point 1.: Draw $Y \sim \Nor(0,h)$
+\item Page 208, Line 9: $k \neq i,j$ instead of $j \neq i,j$ 
+\item Page 212, Figure 5.26: $\alpha = 10$.
+\item Page 212, Line $-8$: $\beta t + \int_0^t\int_0^{\infty} x N(\di s, \di
+x)$. 
+
+\item Page 213, Line 4: The characteristic function \ldots.
+
+\item Page 232, Line $-8$: {\tt B} should be {\tt B'}. This has been
+corrected in the accompanying code. Qualitatively the results remain
+the same.
+\item Page 234: First displayed equation under the Proof of Theorem
+  6.2.1: $\di \by \ra \di \bx$
+\item Page 248, Point 4: Output $\bX_T$ as \ldots
+\item Page 262, Line 5: ``two uniform'' should read ``three uniform''
+\item Page 274, last line of Section 6.4: Algorithm~14.10.
+\item Page 322, definition of theta function: $\sum_{k=-\infty}^{\infty}
+  \big( \varphi(~ ) + \varphi(~)\big)$.
+\item Page 323, Line $-8$: Thus, we have that $n \hat{f}_k \approx
+...$. 
+\item Page 231, Line $-10$: Replace ``$\Student_{\nu}(\bmu, \Sigma)$'' with
+  ``Student''.
+\item Page 231, Line $-9$: Replace ``The vector $\bmu$'' with ``The
+  initial state of the random walk sampler''.    
+\item Page 232, Line 1: Remove ``$\Student_{\nu}(\bmu, \Sigma)$''.
+
+\item Page 332. Figure 8.11. The legends are reversed: the solid line
+corresponds to the Bootstrap.
+
+\item Page 341, Lines $-12$ and $-11$: $\Pm_{H_0}(T \geq t) \approx 1 -
+  F(t)$, where $F$ is the cdf of the $\chi^2_{k-1}$ distribution.
+\item Page 342, Lines $-2$ and $-1$: $\Pm_{H_0}(T \geq t) \approx 1 -
+  F(t)$, where $F$ is the cdf of the $\chi^2_{k-1 - r}$ distribution.
+\item Page 349, Line $-3$: $Y_i \ra Y_k$.
+\item Page 361, Point 2: Generate $d$  independent uniform permutations,
+$\vect{\Pi}_1,\ldots,\vect{\Pi}_d$, of $(1,\ldots,K)$. 
+\item Page 361, Point 3: Set
+\[
+V_{kj}=\frac{\vect{\Pi}_{jk}-1+\bU_{kj}}{K}, \quad  j=1,\ldots,d, \quad k=1,\ldots,K.
+\]
+\item Page 361. In the 10th line of the $\matlab$ code {\tt + 1-
+    U} should be {\tt -1 + U}. The code on the net was/is correct. 
+\item Page 361, Line 3 in Example 9.6: $n=200$.
+\item Page 376, Line 15: $2 U_4, U_5 \ra U_4, 2 U_5$ 
+\item Page 377. We state that quasi Monte Carlo performs here the best, but
+actually the control variable method is better, as it gives the
+lowest estimated variance. 
+\item Page 382, Line $-1$: Remove the absolute value ($|~|$) sign.
+\item Page 386, Lines $-3$ and $-1$: $\Em$ should be $\Em_{_*\theta}$.
+\item Page 387, Line 2:  $\Em$ should be $\Em_{_*\theta}$.
+\item Page 388, Line 5: $S_n = S_{n-1} + B_n - A_n$
+%\item page 714, line -8: {\em includes} instead of include. 
+
+\item Page 395, Theorem~10.3.2: (10.14) should be replaced with
+(10.15) (three times).
+
+\item Page 402, Figure 10.3: $\gamma$ should be $b$. Also, the $n$ on
+  the horizontal axes should be $k$.
+
+\item Page 403, Line 13: Replace ``kernel'' with ``density''. 
+\item Page 403, $\matlab$ code: replace {\tt gamma} with {\tt b}. 
+\item Page 404, Lines 16 and $-5$: $f(\bx)$ should be $f(\bx;\bu)$.  
+\item Page 413, Point 5 (Final Estimator): $\prod_{t=1}^T (N_t/N)$.
+
+\item Page 413, Line $-3$ interchange ``smaller'' and ``larger''. 
+\item Page 428, Lines 10, 13, and 14: $H(\bX)$ should be $H(\bx)$.
+\item Page 454, Line $-2$: $U_d$ should be $U_n$.
+
+
+\item Page 466, Line 9: $\bet(u_k/(1-u_k),1)$.
+
+\item Page 466, Line 5: The argument of $\ln()$ should be $v/(1-v)
+  x^{v/(1-v) - 1}$. 
+\item Page 466, Table 13.1: $v_t \ra \bv_t$.
+\item Page 469, Line $-8$: when all $\{\hat{p}_i\}$ \ldots  
+\item Page 470, Lines 12+13: $\bp_t \ra \hat{\bp}_t$ and $p_{tk} \ra
+  \hat{p}_{tk}$ 
+\item Page 484, Line $-9$: $2k \ra 2k -1$.
+\item Page 485, Caption of Figure 14.1: $2k \ra 2k -1$.
+\item Page 467, Line 9: {\tt Beta(u/(1-u),1)}.
+\item Page 467, Line 16:  {\tt Beta(v/(1-v),1)}.
+\item Page 485, 2nd line in Section 14.2: ``special case'' should be
+  ``generalization'' 
+\item Page 493, Line $-2$: Algorithm 14.4.
+\item Page 499, Line $-7$: $\bx^\T$ should be $\bz^\T$
+\item Page 505, last line of Algorithm 14.8: (14.16) $\ra S$.
+ \item Page 506, Table 14.4: Algorithm 14.4 $\ra$ Algorithm 14.8.
+\item Page 506, Table 14.4. The constraint matrix was (incorrectly) read
+  from the {\tt Sento1.dat} file in column format, instead of row
+  format. The first row of our constraint matrix starts with 
+$47, 667, 73, 67, \ldots$, whereas in the original problem it starts
+  with $47, 774, 76, 56, \ldots$. 
+\item Page 511, Line $-2$ above Algorithm 14.10: Remark 6.4 $\ra$
+  Section 6.4.
+\item Page 511, Algorithm 14.10: $M \times (T-1)$ matrix 
+\item Page 512, Point 2: ``within row variance'' should be ``within
+  column variance''
+\item Page 529, displayed equation in Step 4: $k$ should be $i$
+\item Page 545, Line $-6$: Section~11.3 $\ra$ Section~11.2
+\item Page 595, Line 3: $\vect{\xi}$ should be $\vect{\xi}/|\scS^2|$
+\item Page 649, Line $-7$: $(l,r)$ instead of $[l,r]$.
+\item Page 672, Line 14: $(\hat{\btheta} - \btheta_0)$ should be 
+ $(\btheta_0 - \hat{\btheta})$. 
+\item Page 696, Line 9: delete ``squared''
+\item Page 707, Line $-4$: $\lambda_s$ should be $\lambda_t$.
+
+\item Page 708, Line 9: $\bX_1$ and $\bX_2$ are independent \ldots.
+\item Page 715, Line 4: $\sum \big( \tilde{f}() +\tilde{f}()\big)$.
+\item Page 715, Line 6  $\sum \big( \e() +\e()\big)$.
+ 
+\end{enumerate}
+\end{document}
+
+
+
+

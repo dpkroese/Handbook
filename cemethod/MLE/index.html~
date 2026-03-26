@@ -1,0 +1,50 @@
+<html>
+<body>
+
+<table border="1"  cellpadding="5">
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/cemethod/MLE/ce_dirichlet_mle_fp.m">ce_dirichlet_mle_fp.m</a>
+</td>
+<td>
+Generates Dirichlet data, computes the MLE via CE with normal updating, and computes the MLE via a fixed point method for comparison.  Uses 
+dirichlet_log_like.m, dirichletrnd.m, and dirichlet_MLE_FP.m
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/cemethod/MLE/dirichlet_log_like.m">dirichlet_log_like.m</a>
+</td>
+<td>
+Computes the log-likelihood function for Dirichlet data.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/cemethod/MLE/dirichlet_MLE_FP.m">dirichlet_MLE_FP.m</a>
+</td>
+<td>
+Computes the MLE of Dirichlet data via a fixed point technique.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/cemethod/MLE/dirichletrnd.m">dirichletrnd.m</a>
+</td>
+<td>
+Generates Dirichlet data.
+</tr>
+
+
+</table>
+
+</br>
+<a href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/cemethod/">back</a>
+</body>
+</html>

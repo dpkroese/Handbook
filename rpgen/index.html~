@@ -1,0 +1,255 @@
+<html>
+
+<body>
+
+<table border="1" cellpadding="5">
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/brownian_bridge.m">brownian_bridge.m</a>
+</td>
+<td>
+Generates a Brownian bridge process.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/brownian_bridge_stratification.m">brownian_bridge_stratification.m</a>
+</td>
+<td>
+Generates a stratified Brownian motion paths.   Uses brownian_bridge.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/compp.m">compp.m</a>
+</td>
+<td>
+Generates a compound Poisson process.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/fbm.m">fbm.m</a>
+</td>
+<td>
+Generates fractional Brownian motion via fractional Gaussian noise.
+</tr>
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/findneigh.m">findneigh.m</a>
+</td>
+<td>
+Find the neighboring sites in a grid. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/gbm_comp.m">gbm_comp.m</a>
+</td>
+<td>
+A comparison of SDE implementations.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/geometricbm.m">geometricbm.m</a>
+</td>
+<td>
+Generates a geometric Brownian motion.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/gp_sparsechol.m">gp_sparsechol.m</a>
+</td>
+<td>
+Generating a Gaussian Markov random field. Uses findneigh.m and ij2k.m
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/gp_sparsechol_cond.m">gp_sparsechol_cond.m</a>
+</td>
+<td>
+Similar to gp_sparsechol.m but with boundary conditions. Uses
+findneigh.m and ij2k.m. 
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/hompoich.m">hompoich.m</a>
+</td>
+<td>
+Generates a homogeneous Poisson process and its convex hull.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/hypercube.m">hypercube.m</a>
+</td>
+<td>
+Generates a decimal representation of a Markov chain on a hypercube. 
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/ij2k.m">ij2k.m</a>
+</td>
+<td>
+Converts from (i,j) coordinates to a label k.
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/jumpdiff.m">jumpdiff.m</a>
+</td>
+<td>
+Generates a jump diffusion.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/maze.m">maze.m</a>
+</td>
+<td>
+Generates the maze Markov chain.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/mjprep.m">mjprep.m</a>
+</td>
+<td>
+Generates a realization of a reliability Markov jump process. 
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/movav.m">movav.m</a>
+</td>
+<td>
+Generates a moving average time series.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/nonhommjp.m">nonhommjp.m</a>
+</td>
+<td>
+Generates a non-homogeneous Markov jump process via acceptance-rejection.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/ou_timechange_ex.m">ou_timechange_ex.m</a>
+</td>
+<td>
+Generating an Ornstein-Uhlenbeck process via a time change.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/pois.m">pois.m</a>
+</td>
+<td>
+Generates a non-homogeneous Poisson process. 
+</tr>
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/rbm.m">rbm.m</a>
+</td>
+<td>
+Generates a reflected Brownian motion.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/rpcauchy.m">rpcauchy.m</a>
+</td>
+<td>
+Generates a Cauchy process.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/statgaus.m">statgaus.m</a>
+</td>
+<td>
+Generates a stationary Gaussian process via circular embedding.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/vdpol.m">vdpol.m</a>
+</td>
+<td>
+Generates a random Duffing-Van der Pol Oscillator.
+</tr>
+
+
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/rpgen/wp3d.m">wp3d.m</a>
+</td>
+<td>
+Generates a 3-dimensional Wiener process.
+</tr>
+
+
+
+
+</table>
+
+
+</br>
+<a href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook">back</a>
+</body>
+</html>

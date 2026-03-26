@@ -1,0 +1,85 @@
+* general *
+
+0) Mention all works with Matlab 7.6.0 (R2008a) 
+1) Emphasise that code is not written for efficiency; and showcases different styles
+2) Recommend that the workspace is cleared with a "clear all" command before running each of 
+   the programs
+
+* unifrng *
+
+1) Ex 1.5 : mention + code?
+
+* quasimc *
+
+1) Ex 2.3 in tex: remove first line of code (ie %halton.m) since this is a function!
+
+* rvgen *
+
+1) Code for example 3.10 should have first line: %mixturefin.m
+
+2) why unifperm1.m and not unifperm.m ? 
+
+* rpgen *
+
+1) Ex 5.1 in tex: remove first line of ij2k.m code (ie %ij2k.m) since this is a function!
+2) In Ex 5.8, why is it called pois2.m and not simply pois.m?
+3) Also, why gp_sparsechol_cond3.m and nor gp_sparsechol_cond.m?
+
+* des*
+
+1) Inventory example: Should we keep or remove the %Inventory/... header for the three functions?
+
+2) Repairman example: Should we keep or remove the %Repairman/... header for the two functions?
+
+* statan *
+
+1) Ex 8.1 code: need to comment the two comments!!!
+
+2) Converse comment from des: if we keep the comments on functions, shouldn't we put a %KDE/... 
+   header for the KDE ones?
+
+* varred *
+
+1) lhcsbridge.m bug: second line of for loop --- replace rand(K,d) with U (have done in code)
+2) wsbridge.m : indent the while loop! ( have done in code)
+
+* res *
+
+1) remove first "%set up parameters" comment in loss_probab.m
+
+* sensan *
+
+1) in H.m for Example 11.3, the a=[...] vector is redundant; it should be removed. (have done in code)
+
+* opt * 
+
+1) Since programs now in base dir --- make sure all references to folders are gone in opt.tex!  
+(also the key name change SA --> StochApprox for the first program)
+
+2) Inventory opt example: Should we keep or remove the %Inventory/... header for the three functions?
+
+* particle *
+
+1) As far as I can see, we don't say we give code for Example 14.1 in the book --- should we give it anyway?  (+ where is code?  Check latest version.)
+
+2) As far as I can see, we don't say we give code for Example 14.2 in the book --- should we give it anyway?  (+ where is code?  Check latest version.)
+
+3) As far as I can see, we don't say we give code for Example 14.4 in the book --- should we give it anyway?
+
+... (same comment for essentially all of this chapter)
+
+* appldiff *
+
+1) slight naming quirkiness: initbound_ex_script.m should probably be changed to termbound_ex_script.m
+
+* applfin *
+
+applfin/down_in_call.m : not listed in book in the chaper; not explicitly mentioned that it is needed and can 
+found on the handbook website.  (Have put it in the right place for the website)
+
+* applrel *
+
+1) Code / mention of ex 16.5?  16.6?  16.7?
+
+2) applrel/relbty_marginals/data.m : may need some comment cleaning?
+

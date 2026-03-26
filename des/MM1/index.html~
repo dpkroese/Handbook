@@ -1,0 +1,42 @@
+<html>
+
+<body>
+
+<table border="1" cellpadding="5">
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/MM1/arrival.m">arrival.m</a>
+</td>
+<td>
+Subroutine for arrival events.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/MM1/departure.m">departure.m</a>
+</td>
+<td>
+Subroutine for departure events.
+</tr>
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/MM1/main.m">main.m</a>
+</td>
+<td>
+Main simulation script for the M/M/1 queueing system. Uses arrival.m and departure.m.
+</tr>
+
+
+</table>
+
+</br>
+<a href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/des/">back</a>
+</body>
+</html>

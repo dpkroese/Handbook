@@ -1,0 +1,149 @@
+Testing done in Matlab 7.6.0 (R2008a)
+
+* unifrng * 
+
+0) Nothing extra
+
+* quasimc *
+
+0) Nothing extra
+
+* rvgen * 
+
+1) copula.m : gamrnd (stats), tcdf (stats), gaminv (stats), and norminv (stats)
+
+2) normt.m : normcdf (stats) and norminv (stats)
+
+* probdist * 
+
+1) bingen.m : binopdf (stats) for plotting
+
+2) binomialrnd.m : nbinrnd (stats) 
+
+3) binomrnd_beta.m : betarnd (stats) 
+
+4) gamma_best.m : If plotting code is uncommented, uses  gamcdf (stats) and ecdf (stats)
+
+5) hyperg.m : If plotting code is uncommented, uses hygepdf (stats) 
+
+6) negbin.m : uses nbinpdf (stats) for plotting
+
+* rpgen *
+
+1) brownian_bridge_stratification.m : norminv (stats) and normpdf (stats)
+
+2) hompoich.m : poissrnd (stats)
+
+3) jumpdiff.m : poissrnd (stats)
+
+* mcmc *
+
+1) down_and_in_Call.m : If smoothing stuff uncommented, uses csaps (spline) and fnval (spline)
+
+2) HDR\S.m : normcdf (stats)
+
+3) normt2.m : normcdf (stats) and norminv (stats)
+
+4) logit_model.m : binornd (stats) gamrnd (stats)
+
+5) normt.m : normcdf (stats) and norminv (stats)
+
+6) probit_model.m : binornd (stats) and normcdf (stats) 
+
+7) slice_sampler.m : gamcdf (stats) and gampdf (stats)
+
+8) zip.m : poissrnd (stats), gamrnd (stats), betarnd (stats), and prctile (stats)
+
+* des *
+
+0) Nothing extra
+
+* statan *
+
+1) chi2eq.m : cdf (stats)
+
+2) covmethod.m : xcov (signal processing)
+
+3) kolsmir.m : kstest (stats)
+
+4) mcint.m : icdf (stats)
+
+5) qqplotex.m : icdf (stats) 
+
+6) resampratio.m : normpdf (stats)
+
+7) stateda.m : ecdf (stats) and ksdensity (stats)
+
+8) stateda2.m : quantile (stats) 
+
+* varred *
+
+0) Nothing extra
+
+* res *
+
+1) compsum.m : poissrnd (stats) gamrnd (stats)
+
+2) loss_probab.m : norminv (stats) normcdf (stats)
+
+3) sumlognor.m : logncdf (stats) randsample (stats) lognrnd (stats)
+
+* sensan *
+
+0) Nothing extra
+
+* opt * 
+
+0) Nothing extra
+
+* cemethod *
+
+1) MLE/dirichletrnd.m : gamrnd (stats)
+
+* particle *
+
+1) Bayesian_split.m : binornd (stats)
+
+2) stratified_split.m : randsample (stats)
+
+* applfin *
+
+1) asian_option_CMC.m : norminv (stats)
+
+2) asian_option_Control_variable.m : normcdf (stats) and norminv (stats)
+
+3) asian_option_QMC.m : norminv (stats)
+
+4) BS.m : normcdf (stats)
+
+5) down_and_in_Call_conditional_est.m : norminv (stats)
+
+6) down_and_in_Call_Importance_Sampling.m : csaps (spline) fnval (spline)
+
+7) EU_Call_conditional_est.m : norminv (stats)
+
+8) sensitivites_IS_with_CE.m : csaps (spline) fnval (spline)
+
+9) sensitivites_pathwise_Crude_Monte_Carlo.m : norminv (stats)
+
+* applrel *
+
+1) hetero_PMC.m does *not* run --- something to do with global GRAPH in S.m
+
+2) leap_evolve.m does *not* run --- something to do with global GRAPH in S.m
+
+3) relbty_marginals/conditional_rnd.m : norminv (stats) and normcdf (stats)
+
+4) relbty_marginals/relbty_marginals.m : norminv (stats)
+
+5) relbty_marginals/stratified_split.m : randsample (stats)
+
+6) relbty_marginals/W.m : normcdf (stats)
+
+* appldiff *
+
+0) Nothing extra
+
+* appstat *
+
+1) gammMLE.m : gamrnd (stats)

@@ -1,0 +1,141 @@
+<html>
+
+
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/cdf_laplace.m">cdf_laplace.m</a>
+</td>
+<td>
+Evaluates the standard Laplace cdf.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/CE_example_gibbs.m">CE_example_gibbs.m</a>
+</td>
+<td>
+Estimates the shortest path in the bridge example using importance sampling, by first simulating from the optimal importance sampling density via Gibbs sampling, and then using the corresponding CE-optimal estimates as parameters.  Uses h.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/compsum.m">compsum.m</a>
+</td>
+<td>
+Estimates an overflow probability associated with a random (compound) sum, arising from a problem in risk insurance, using 
+the optimal exponential twist. 
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/h.m">h.m</a>
+</td>
+<td>
+Returns the shortest path for the bridge example.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/loss_probab.m">loss_probab.m</a>
+</td>
+<td>
+Determines the probability of large portfolio losses in a certain financial model, by first simulating from the optimal importance sampling density via the hit-and-run algorithm, and then using the CE-optimal estimates for importance sampling.  Uses score.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/NeyPea.m">NeyPea.m</a>
+</td>
+<td>
+Estimating an overflow probability associated with a Neyman-Pearson test using the optimal state-independent change of measure.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/OU_process_splitting.m">OU_process_splitting.m</a>
+</td>
+<td>
+Estimates a hitting probability of a two-dimensional Ornstein-Uhlenbeck process, using splitting.  Uses ou_split.m
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/ou_split.m">ou_split.m</a>
+</td>
+<td>
+Implements exact sampling from a two-dimensional Ornstein-Uhlenbeck process, for use with the hitting probability example.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/polkinex.m">polkinex.m</a>
+</td>
+<td>
+Estimates the tail probability of the steady-state waiting time in an M/G/1 queue, using a control variable estimator suggested by the Pollaczek-Khinchin formula.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/score.m">score.m</a>
+</td>
+<td>
+Implements a portfolio loss function.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/siegmund.m">siegmund.m</a>
+</td>
+<td>
+Estimates the hitting time of a positive barrier for a random walk with negative drift via Siegmund's algorithm.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/state_dependent_IS_Laplace.m">state_dependent_IS_Laplace.m</a>
+</td>
+<td>
+Estimates the overflow probability of a sum of iid Laplace terms, using a state-dependent importance sampling scheme.  Uses cdf_laplace.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/sumlognor.m">sumlognor.m</a>
+</td>
+<td>
+Estimates an overflow probability of the sum of independent non-identically distributed log-normals, a problem arising in the computation of certain portfolio measures, using conditioning.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/res/waitGG1.m">waitGG1.m</a>
+</td>
+<td>
+Estimates the steady-state waiting time in an M/M/1 queue via importance sampling with the optimal state-independent change of measure.
+</tr>
+
+
+</table>
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+
+</html>

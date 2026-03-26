@@ -1,0 +1,41 @@
+<html>
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/particle/Bayesian_split/">Bayesian_split (folder)</a>
+</td>
+<td>
+Estimates the marginal likelihood for a certain Bayesian model using the ADAM algorithm.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/particle/resample.m">resample.m</a>
+</td>
+<td>
+Random uniform sampling without replacement from a population.
+
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/particle/stratified_resample.m">stratified_resample.m</a>
+</td>
+<td>
+An implementation of stratified resampling.  Uses resample.m.
+</tr>
+
+
+
+</table>
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<html>
+
+<body>
+
+<table border="1"  cellpadding="5">
+
+
+<tr>
+<td>
+<a
+href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook/appstat/gammMLE.m">gammMLE.m</a>
+</td>
+<td>
+Computes the MLE of gamma data using Newton-Raphson.
+</tr>
+
+</table>
+
+</br>
+<a href="http://www.maths.uq.edu.au/~kroese/montecarlohandbook">back</a>
+</body>
+
+</html>

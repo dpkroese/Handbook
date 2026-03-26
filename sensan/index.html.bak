@@ -1,0 +1,92 @@
+<html>
+
+
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/fd_bridge.m">fd_bridge.m</a>
+</td>
+<td>
+Estimates the gradient (at one point) of the length of the shortest path in the bridge example via 
+finite differences, where the links each have 
+independent, non-identical uniform distributions.  Uses h1.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/gradresponsesurfis.m">gradresponsesurfis.m</a>
+</td>
+<td>
+Estimates the gradient response surface of the length of the shortest path in the bridge example, with respect to theta, 
+when the first link is exponentially distributed with mean theta, via the score function method.  Uses H.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/h1.m">h1.m</a>
+</td>
+<td>
+Returns the shortest path in the bridge example, allowing for different scaling of the links.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/H.m">H.m</a>
+</td>
+<td>
+Returns the shortest path in the bridge example.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/HK.m">HK.m</a>
+</td>
+<td>
+Returns the shortest path in the bridge example, allowing for different scaling of the links.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/ipabridge.m">ipabridge.m</a>
+</td>
+<td>
+Estimates the gradient (at one point) of the length of the shortest path in the bridge example via 
+infinitesimal perturbation analysis.  Uses HK.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/sfbridge.m">sfbridge.m</a>
+</td>
+<td>
+Estimates the gradient (at one point) of the length of the shortest path in the bridge example via 
+the score function method.  Uses H.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook/sensan/wtgrad.m">wtgrad.m</a>
+</td>
+<td>
+Estimates the derivative of the expected steady-state waiting time in an M/M/1 queue.
+</tr>
+
+
+</table>
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+
+</html>

@@ -1,0 +1,318 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+  <head>
+	<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-18J3TP1FFC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-18J3TP1FFC');
+</script>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="Author" content="Dirk P. Kroese">
+   <meta name="GENERATOR" content="Mozilla/4.72 [en] (X11; I; SunOS 5.8 sun4u) [Netscape]">
+   <title>Handbook of Monte Carlo Methods - Homepage
+</title>
+
+
+</head>
+
+
+<body text="#000000" bgcolor="#FFFFFF" link="#0000FF" vlink="#0000FF" alink="#0000FF">
+&nbsp;
+<b>
+<p><font color="#000099"><font size="6">
+ Handbook of Monte Carlo Methods
+</font></font></p> 
+<br>
+<A href="handbook_large.jpg">
+<img src="handbook_small.jpg"  border=0 height="250" width = "300"></A>
+<img src="handbook_jpn.jpg"  border=0 height="250" width = "180">
+&nbsp;&nbsp;  &nbsp;&nbsp;  &nbsp;&nbsp;  
+<img SRC="pic1.jpg" width = 330>
+
+ </p>
+</b>
+This homepage  accompanies the book:
+<p><b>
+D.P. Kroese, T. Taimre, Z.I. Botev (2011). <i>Handbook of Monte Carlo
+Methods</i>, <br>
+Wiley Series in Probability and Statistics, John Wiley and Sons, New York. 
+</b>
+<p>
+<b>Order Information:</b>
+[<a
+href="https://www.wiley.com/en-us/Handbook+of+Monte+Carlo+Methods-p-9781118014943">
+Wiley</a>
+| 
+<a 
+href="https://www.amazon.com/Handbook-Monte-Methods-Probability-Statistics-ebook/dp/B00D9NT5B0/ref=sr_1_7?crid=37LCQ5LST00V0&dib=eyJ2IjoiMSJ9.Em1nXROAljTR9AIw5wGrMJzsBNshm4Jl5-Ob7XzAU6v5oyX2EayhFhA_4Y3JiDtkzh52yoMwSV9ezyexyCshyJ7n20ymhDi9TrYBZAQiQCEJDNPDA--VpGUXB0CvCq96D8EIKJ78aAwPYwxh6N2HL4-2dUb-OcYOhCRFmNTIMPdADaResWK3CBafMvtiG_po.hdrV4XBM6ZHeDibFXP18RHCrjBtL-VBQc0p9-sjWICs&dib_tag=se&keywords=kroese+dirk&qid=1754627923&sprefix=kroese+di%2Caps%2C301&sr=8-7">Amazon
+</a>
+ ]
+<p>
+<b>Table of Contents:</b>
+<a href="handbooktoc.pdf">pdf</a>
+
+<p>
+<a href="../mccourse.pdf">Lecture notes</a> for a graduate
+course on Monte Carlo methods given at the 2011 Summer School of the Australian
+Mathematical Sciences Institute (AMSI). 
+ The notes (176 pages) present a highly condensed version of the
+ Handbook (772 pages).
+
+<hr noshade WIDTH="100%">
+
+<table BORDER=0 CELLSPACING=10 CELLPADDING=10 COLS=2 WIDTH="700" >
+<tr VALIGN=TOP BGCOLOR="#FFFFFF">
+<td>
+  <table BORDER=0 CELLSPACING=10 COLS=1 WIDTH="350"  >
+  <tr>
+      <td><b> Matlab Programs:</b>
+     <br>
+
+<table align=left border=0 cellpadding=3 cellspacing=5>
+
+ <tr>
+    <td align=left> Chapter</td>
+    <td align=center> Title </td>
+  </tr>
+
+ <tr>
+  <td align=center>1</td>
+ <td> 
+ <a
+ href="./unifrng/">Uniform
+ Random Number Generation</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>2</td>
+ <td> 
+ <a
+ href="./quasimc/">Quasirandom
+ Number Generation </a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>3</td>
+ <td> 
+ <a
+ href="./rvgen/">Random
+ Variable Generation</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>4</td>
+ <td> 
+ <a
+ href="./probdist/">Probability
+ Distributions</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>5</td>
+ <td> 
+ <a
+ href="./rpgen/">Random
+ Process Generation</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>6</td>
+ <td> 
+ <a
+ href="./mcmc/">Markov
+ Chain Monte Carlo</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>7</td>
+ <td> 
+ <a
+ href="./des/">Discrete
+ Event Simulation</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>8</td>
+ <td> 
+ <a
+ href="./statan/">Statistical
+ Analysis of Simulation Data</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>9</td>
+ <td> 
+ <a
+ href="./varred/">Variance
+ Reduction</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>10</td>
+ <td> 
+ <a
+ href="./res/">Rare-Event
+ Simulation</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>11</td>
+ <td> 
+ <a
+ href="./sensan/">Sensitivity
+ Analysis</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>12</td>
+ <td> 
+ <a
+ href="./opt/">Randomized
+ Optimization</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>13</td>
+ <td> 
+ <a
+ href="./cemethod/">Cross-Entropy
+ Method</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>14</td>
+ <td> 
+ <a
+ href="./particle/">Particle
+ Methods </a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>15</td>
+ <td> 
+ <a
+ href="./applfin/">Applications
+ to Finance </a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>16</td>
+ <td> 
+ <a
+ href="./applrel/">Applications
+ to Network Reliability</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>17</td>
+ <td> 
+ <a
+ href="./appldiff/">Applications
+ to Differential Equations</a> </td>
+ </tr>
+
+
+ <tr>
+  <td align=center>B</td>
+ <td> 
+ <a
+ href="./appstat/">Elements of Mathematical Statistics</a> </td>
+ </tr>
+
+
+
+
+</table>
+
+
+
+  </table>
+      <td>
+
+  
+<table BORDER=0 CELLSPACING=10 COLS=1 WIDTH="400"  >
+<tr>
+<td><b>Notices:</b><br>
+
+<ul>
+
+<li>
+This code is free to use. However, when you use the code in your
+research, please cite the Handbook.
+</li>
+<p>
+<li>
+This code was tested under Matlab 7.6.0 (R2008a). We have made an effort to
+make the programs compatible with earlier (and later) versions of
+Matlab, but cannot give a guarantee that they will work with other versions.  
+</li>
+<p>
+<li>
+Our aim was to provide simple code that is in direct correspondence
+with the algorithms and theory in the Handbook, rather than provide the fastest
+possible implementation. We have deliberatly used a mix of 
+programming styles, to showcase the different approaches that can be
+used to implement Monte Carlo algorithms.
+</li>
+<p>
+<li>It is recommended to clear the workspace before running the
+programs (issue a "clear all").
+</li>
+
+<p>
+<li>
+Please report any errors to <a href="mailto:kroese@maths.uq.edu.au">kroese@maths.uq.edu.au</a>.<br>
+Here is a <a href="./errata.pdf"> list of errata</a> for the handbook.  
+
+<p>
+</li>
+<li>
+All Matlab programs are contained in the following zip file (138KB): 
+ <a href="./AllMatlabPrograms.zip">AllMatlaPrograms.zip </a>. Thank
+ you 
+ Chandrasekhar R. (Reddy) Gukhal from Columbia University for
+ suggesting this.
+</li>
+
+</ul>
+
+
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</td>
+</tr>
+</ul>
+</td>
+</tr>
+</table>
+</td>
+<hr noshade WIDTH="100%">
+
+<p>Back to Dirk Kroese's <a href="../index.html">homepage</a> &nbsp;
+
+</body>
+</html>
+

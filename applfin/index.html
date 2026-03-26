@@ -1,0 +1,148 @@
+<html>
+<body>
+
+<table border="1"  cellpadding="5">
+
+<tr>
+<td>
+<a
+href="./asian_option_CMC.m">asian_option_CMC.m</a>
+</td>
+<td>
+Prices a European style Asian call option via crude Monte Carlo.
+</tr>
+
+<tr>
+<td>
+<a
+href="./asian_option_Control_variable.m">asian_option_Control_variable.m</a>
+</td>
+<td>
+Prices a European style Asian call option using a control variable approach.
+</tr>
+
+<tr>
+<td>
+<a
+href="./asian_option_QMC.m">asian_option_QMC.m</a>
+</td>
+<td>
+Prices a European style Asian call option via quasi Monte Carlo.  Uses faure.m and h.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="./BS.m">BS.m</a>
+</td>
+<td>
+Implements the Black-Scholes formula.
+</tr>
+
+<tr>
+<td>
+<a
+href="./down_and_in_Call_conditional_est.m">down_and_in_Call_conditional_est.m</a>
+</td>
+<td>
+Prices a down-and-in call option with a discretely monitored barrier via conditioning.  Uses BS.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="./down_and_in_Call_Importance_Sampling.m">down_and_in_Call_Importance_Sampling.m</a>
+</td>
+<td>
+Prices a down-and-in call option with a discretely monitored barrier via importance sampling.  Uses down_in_call.m.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="./down_in_call.m">down_in_call.m</a>
+</td>
+<td>
+Implements the importance function for a down-and-in call option.
+</tr>
+
+<tr>
+<td>
+<a
+href="./EU_Call_conditional_est.m">EU_Call_conditional_est.m</a>
+</td>
+<td>
+Prices a European call option with stochastic volatility via conditioning.  Uses BS.m.
+</tr>
+
+<tr>
+<td>
+<a
+href="./faure.m">faure.m</a>
+</td>
+<td>
+Computes Faure points for use in quasi Monte Carlo.
+</tr>
+
+<tr>
+<td>
+<a
+href="./h.m">h.m</a>
+</td>
+<td>
+Computes the sample path and price of a European style Asian call option, given a sequence of (quasi/pseudo) random numbers.
+</tr>
+
+
+<tr>
+<td>
+<a
+href="./payoff_times_score.m">payoff_times_score.m</a>
+</td>
+<td>
+Implements the hit-and-run sampler for sampling from the optimal importance sampling density.
+</tr>
+
+<tr>
+<td>
+<a
+href="./QMC_run_script.m">QMC_run_script.m</a>
+</td>
+<td>
+A script to price a European style Asian call option via quasi Monte Carlo and crude Monte Carlo for a range of trading days. 
+Uses asian_option_QMC.m
+</tr>
+
+
+
+
+
+<tr>
+<td>
+<a
+href="./sensitivites_IS_with_CE.m">sensitivites_IS_with_CE.m</a>
+</td>
+<td>
+Estimates the Delta or Vega of a call option with discretely monitored barrier via importance sampling.  Uses payoff_times_score.m, and for plotting uses csaps.m (spline toolbox).
+</tr>
+
+
+<tr>
+<td>
+<a
+href="./sensitivites_pathwise_Crude_Monte_Carlo.m">sensitivites_pathwise_Crude_Monte_Carlo.m</a>
+</td>
+<td>
+Estimates the Delta and the Vega for an Asian call option via pathwise derivative estimation.
+</tr>
+
+
+
+
+</table>
+
+</br>
+<a href="https://people.smp.uq.edu.au/DirkKroese/montecarlohandbook">back</a>
+</body>
+</html>
